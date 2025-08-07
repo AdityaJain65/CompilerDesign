@@ -1,0 +1,12 @@
+main:
+t1 = a + b
+param1 = t1
+call fun2
+t2 = retval
+t3 = c + d
+param1 = t3
+call fun3
+t4 = retval
+param1 = t2
+param2 = t4
+call fun1

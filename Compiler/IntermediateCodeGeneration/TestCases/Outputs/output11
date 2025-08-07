@@ -1,0 +1,45 @@
+fibonacci:
+n = param1
+t1 = n 
+t2 = 1 
+t3 = t1 <= t2 
+if (t3) goto L2 
+goto L1 
+L1:
+goto L3 
+L2:
+t4 = n
+retval = t4
+return
+goto L4
+L3:
+t5 = n - 1
+param2 = t5
+call fibonacci
+t6 = retval
+t7 = n - 2
+param1 = t7
+call fibonacci
+t8 = retval
+t9 = t6 + t8
+retval = t9
+return
+L4:
+main:
+t10 = 10
+n = t10
+t11 = n
+param1 = t11
+call fibonacci
+t12 = retval
+result = t12
+t13 = "The %dth Fibonacci number is %d\n"
+t14 = n
+t15 = result
+param1 = t13
+param2 = t14
+param3 = t15
+call printf
+t16 = 0
+retval = t16
+return

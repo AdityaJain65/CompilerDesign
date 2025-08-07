@@ -1,0 +1,11 @@
+void f() {return ;}
+void g() {return;}
+int main(){
+    f();
+    return 0;
+}
+%%
+DEAD g
+DEPTH main
+REACHABLE main,f
+REACHABLE main,g

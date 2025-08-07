@@ -1,0 +1,52 @@
+qwertyuiopasdfghjklzxcvbnm = 10
+{
+    asdfghjkl= 9
+    {
+        zxcvbnm=5
+        {
+            asdfghjkl=3
+            {
+                qwertyuiopasdfghjklzxcvbnm = 81
+                asdfghjkl = 98
+                print asdfghjkl
+                print zxcvbnm
+                asdf = asdfghjkl + zxcvbnm - qwertyuiopasdfghjklzxcvbnm
+                print asdf
+                qwertyuiopasdfghjklzxcvbnm = asdf +qwertyuiopasdfghjklzxcvbnm -asdfghjkl +zxcvbnm -asdf +qwertyuiopasdfghjklzxcvbnm -zxcvbnm +asdf +zxcvbnm -qwertyuiopasdfghjklzxcvbnm
+                print qwertyuiopasdfghjklzxcvbnm
+                {
+                    qwertyuiopasdfghjklzxcvbnm = 5
+                    print qwertyuiopasdfghjklzxcvbnm
+                }
+                print qwertyuiopasdfghjklzxcvbnm
+            }
+            {
+                asdf = 197
+                qwertyuiopasdfghjklzxcvbnm = asdfghjkl +asdf +qwertyuiopasdfghjklzxcvbnm
+                print qwertyuiopasdfghjklzxcvbnm
+                print asdfghjkl
+                print zxcvbnm
+            }
+            {
+                asdfghjkl = 592
+                print asdfghjkl
+                qwertyuiopasdfghjklzxcvbnm = 4617
+                print qwertyuiopasdfghjklzxcvbnm
+            }
+            {
+                print qwertyuiopasdfghjklzxcvbnm
+                print asdfghjkl
+            }
+        }
+        {
+            print qwertyuiopasdfghjklzxcvbnm
+            print asdfghjkl
+        }
+    }
+    {
+        print qwertyuiopasdfghjklzxcvbnm
+        print asdfghjkl
+    }
+}
+print qwertyuiopasdfghjklzxcvbnm
+print asdfghjkl

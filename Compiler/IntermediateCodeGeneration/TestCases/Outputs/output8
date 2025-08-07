@@ -1,0 +1,37 @@
+factorial:
+n = param1
+t1 = n 
+t2 = 0 
+t3 = t1 == t2 
+if (t3) goto L2 
+goto L1 
+L1:
+goto L3 
+L2:
+t4 = 1
+retval = t4
+return
+goto L4
+L3:
+t5 = n - 1
+param2 = t5
+call factorial
+t6 = retval
+t7 = n * t6
+retval = t7
+return
+L4:
+main:
+t8 = 5
+param1 = t8
+call factorial
+t9 = retval
+result = t9
+t10 = "5! = %d\n"
+t11 = result
+param1 = t10
+param2 = t11
+call printf
+t12 = 0
+retval = t12
+return

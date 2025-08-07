@@ -1,0 +1,5 @@
+b_ = 3
+print b_
+{
+    a5 = 4
+    print a5

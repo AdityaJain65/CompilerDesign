@@ -1,0 +1,7 @@
+main:
+t1 = 5 + 2
+t2 = t1 * 3
+a = t2
+t3 = 999
+retval = t3
+return

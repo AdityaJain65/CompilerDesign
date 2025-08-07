@@ -1,0 +1,27 @@
+1: a = 1
+2: L1: 
+3: if a <= m goto L2
+4: a = a + 1
+5: goto L1
+6: L2: 
+7: b = a * 2
+8: c = b + 3
+9: d = c * 2
+10: L3: 
+11: if b > a goto L4
+12: b = b + 5
+13: goto L5
+14: L4: 
+15: b = b - 2
+16: L5: 
+17: print b
+
+
+9
+5
+10
+
+
+Line removed in optimized TAC
+a m
+a b

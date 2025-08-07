@@ -1,0 +1,27 @@
+1: a = 15
+2: b = 10
+3: result = a - b
+4: L1: 
+5: if a > b goto L2
+6: result = result + 5
+7: goto L1
+8: L2: 
+9: print result
+10: L3: 
+11: if a < result goto L4
+12: a = a * 2
+13: goto L5
+14: L4: 
+15: b = b + 1
+16: L5: 
+17: print b
+
+
+4
+12
+17
+
+
+a b result
+Line removed in optimized TAC
+#empty-printSpace

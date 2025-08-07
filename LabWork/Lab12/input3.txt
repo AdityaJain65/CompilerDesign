@@ -1,0 +1,16 @@
+void h() {g();return; }
+void g0() {h(); return;}
+void g() {g0(); return;}
+void f() {g();g0(); return;}
+
+
+int main() {
+    int x; x=8;
+    if(1<x){g();}
+    return 0;
+}
+%%
+REACHABLE g,h
+EVENTUALLY-RECURSIVE  g0
+DEAD f
+DEPTH g0

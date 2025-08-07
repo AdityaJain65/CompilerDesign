@@ -1,0 +1,39 @@
+1: x = 3
+2: y = 4
+3: z = 5
+4: L1: 
+5: if x < y goto L2
+6: z = z + x
+7: a = z + 2
+8: b = a * 3
+9: goto L3
+10: L2: 
+11: z = z - y
+12: a = z + 5
+13: L3: 
+14: print z
+15: L4: 
+16: if z > y goto L5
+17: goto L6
+18: L5: 
+19: x = x + 1
+20: L6: 
+21: z = 2 + y
+
+
+16
+19
+1
+12
+6
+4
+7
+
+
+#empty-printSpace
+Line removed in optimized TAC
+x
+Line removed in optimized TAC
+y z
+x y z
+Line removed in optimized TAC

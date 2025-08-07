@@ -1,0 +1,19 @@
+1: a = b + c
+2: d = -a
+3: if d == e goto L1
+4: h = a * 2
+5: goto L2
+6: L1: 
+7: g = e - 3
+8: L2: 
+9: print h
+
+
+1
+3
+8
+
+
+a e h
+a h
+h

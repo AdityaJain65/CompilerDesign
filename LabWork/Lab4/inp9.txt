@@ -1,0 +1,10 @@
+_ = 1
+__=4
+_67_=               0
+_wwd82xm010_e2ey_91                                    = 8
+print _ 
+print __ 
+print _67_
+print _wwd82xm010_e2ey
+6ygc = 0
+print 6ygc

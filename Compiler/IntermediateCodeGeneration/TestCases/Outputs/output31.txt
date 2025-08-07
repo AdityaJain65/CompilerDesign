@@ -1,0 +1,39 @@
+main:
+t1 = i 
+t2 = 0 
+t3 = t1 == t2 
+if (t3) goto L2 
+goto L1 
+L2:
+t4 = j 
+t5 = 0 
+t6 = t4 <= t5 
+if (t6) goto L4 
+goto L1 
+L1:
+t7 = k 
+t8 = 0 
+t9 = t7 > t8 
+if (t9) goto L4 
+goto L3 
+L3:
+goto L5 
+L4:
+t10 = k 
+t11 = j 
+t12 = t10 >= t11 
+if (t12) goto L7 
+goto L6 
+L6:
+goto L8 
+L7:
+t13 = "Hello World\n"
+param1 = t13
+call printf
+L8:
+goto L9
+L5:
+t14 = "Finished\n"
+param1 = t14
+call printf
+L9:

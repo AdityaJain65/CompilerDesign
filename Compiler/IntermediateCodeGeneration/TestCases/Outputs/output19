@@ -1,0 +1,11 @@
+main:
+t1 = 2
+a = t1
+t2 = 3
+b = t2
+t3 = b * a
+t4 = a + t3
+str[t4] = 'A'
+t5 = 0
+retval = t5
+return

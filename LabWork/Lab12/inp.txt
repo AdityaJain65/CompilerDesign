@@ -1,0 +1,602 @@
+void f() {
+    f();
+    g();
+    return;
+}
+void g() {
+    f();
+    g();
+    return;
+}
+void h() {
+    i();
+    return;
+}
+void i() {
+    int x;
+    x = 2;
+    if (x < 3) {
+        j();
+    }
+    else {
+        h();
+    }
+    if (x == 3) {
+        f();
+    }
+    return;
+}
+void j() {
+    int x;
+    x = 3;
+    h();
+    return;
+}
+void k() {
+    int x;
+    int y;
+    y = 2;
+    x = y;
+    if (x == 1) {
+        h();
+    }
+    else {
+        l();
+    }
+    return;
+}
+void l() {
+    return;
+}
+void p() {
+    q();
+    return;
+}
+void q() {
+    p();
+    return;
+}
+void r() {
+    k();
+    k();
+    k();
+    return;
+}
+void rv() {
+    r();
+    return;
+}
+void rvg() {
+    rv();
+    return;
+}
+void rvgr() {
+    rvg();
+    return;
+}
+void t() {
+    if ((2)-(1) == (((((1)))))) {
+        rvgr();
+        f();
+        j();
+    }
+    else {
+        p();
+    }
+    return;
+}
+
+int main(){
+    int x;
+    int y;
+    y=2;
+    x=1;
+    r();
+    if (x+1 < y) {
+        f();
+    }
+    else {
+        t();
+    }
+    y = x;
+    x = (x - (1));
+    y = (y) + 1;
+    if ((((y)-(((x)))) == (2))||((x+y) == (2))) {
+        rvg();
+    }
+    else {
+        f();
+    }
+    x = y - x;
+    if ((x < y) && (x > y)) {
+        f();
+    }
+    else {
+        rv();
+    }
+    r();
+    k();
+    return 0;
+}
+
+%%
+DEAD main
+DEAD f
+DEAD g
+DEAD h
+DEAD i
+DEAD j
+DEAD k
+DEAD l
+DEAD p
+DEAD q
+DEAD r
+DEAD rv
+DEAD rvg
+DEAD rvgr
+DEAD t
+SELF-RECURSIVE main
+SELF-RECURSIVE f
+SELF-RECURSIVE g
+SELF-RECURSIVE h
+SELF-RECURSIVE i
+SELF-RECURSIVE j
+SELF-RECURSIVE k
+SELF-RECURSIVE l
+SELF-RECURSIVE p
+SELF-RECURSIVE q
+SELF-RECURSIVE r
+SELF-RECURSIVE rv
+SELF-RECURSIVE rvg
+SELF-RECURSIVE rvgr
+SELF-RECURSIVE t
+EVENTUALLY-RECURSIVE main
+EVENTUALLY-RECURSIVE f
+EVENTUALLY-RECURSIVE g
+EVENTUALLY-RECURSIVE h
+EVENTUALLY-RECURSIVE i
+EVENTUALLY-RECURSIVE j
+EVENTUALLY-RECURSIVE k
+EVENTUALLY-RECURSIVE l
+EVENTUALLY-RECURSIVE p
+EVENTUALLY-RECURSIVE q
+EVENTUALLY-RECURSIVE r
+EVENTUALLY-RECURSIVE rv
+EVENTUALLY-RECURSIVE rvg
+EVENTUALLY-RECURSIVE rvgr
+EVENTUALLY-RECURSIVE t
+DEPTH main
+DEPTH f
+DEPTH g
+DEPTH h
+DEPTH i
+DEPTH j
+DEPTH k
+DEPTH l
+DEPTH p
+DEPTH q
+DEPTH r
+DEPTH rv
+DEPTH rvg
+DEPTH rvgr
+DEPTH t
+REACHABLE f, g
+REACHABLE f, h
+REACHABLE f, i
+REACHABLE f, j
+REACHABLE f, k
+REACHABLE f, l
+REACHABLE f, p
+REACHABLE f, q
+REACHABLE f, r
+REACHABLE f, rv
+REACHABLE f, rvg
+REACHABLE f, rvgr
+REACHABLE f, t
+REACHABLE f, main
+REACHABLE g, f
+REACHABLE g, h
+REACHABLE g, i
+REACHABLE g, j
+REACHABLE g, k
+REACHABLE g, l
+REACHABLE g, p
+REACHABLE g, q
+REACHABLE g, r
+REACHABLE g, rv
+REACHABLE g, rvg
+REACHABLE g, rvgr
+REACHABLE g, t
+REACHABLE g, main
+REACHABLE h, f
+REACHABLE h, g
+REACHABLE h, i
+REACHABLE h, j
+REACHABLE h, k
+REACHABLE h, l
+REACHABLE h, p
+REACHABLE h, q
+REACHABLE h, r
+REACHABLE h, rv
+REACHABLE h, rvg
+REACHABLE h, rvgr
+REACHABLE h, t
+REACHABLE h, main
+REACHABLE i, f
+REACHABLE i, g
+REACHABLE i, h
+REACHABLE i, j
+REACHABLE i, k
+REACHABLE i, l
+REACHABLE i, p
+REACHABLE i, q
+REACHABLE i, r
+REACHABLE i, rv
+REACHABLE i, rvg
+REACHABLE i, rvgr
+REACHABLE i, t
+REACHABLE i, main
+REACHABLE j, f
+REACHABLE j, g
+REACHABLE j, h
+REACHABLE j, i
+REACHABLE j, k
+REACHABLE j, l
+REACHABLE j, p
+REACHABLE j, q
+REACHABLE j, r
+REACHABLE j, rv
+REACHABLE j, rvg
+REACHABLE j, rvgr
+REACHABLE j, t
+REACHABLE j, main
+REACHABLE k, f
+REACHABLE k, g
+REACHABLE k, h
+REACHABLE k, i
+REACHABLE k, j
+REACHABLE k, l
+REACHABLE k, p
+REACHABLE k, q
+REACHABLE k, r
+REACHABLE k, rv
+REACHABLE k, rvg
+REACHABLE k, rvgr
+REACHABLE k, t
+REACHABLE k, main
+REACHABLE l, f
+REACHABLE l, g
+REACHABLE l, h
+REACHABLE l, i
+REACHABLE l, j
+REACHABLE l, k
+REACHABLE l, p
+REACHABLE l, q
+REACHABLE l, r
+REACHABLE l, rv
+REACHABLE l, rvg
+REACHABLE l, rvgr
+REACHABLE l, t
+REACHABLE l, main
+REACHABLE p, f
+REACHABLE p, g
+REACHABLE p, h
+REACHABLE p, i
+REACHABLE p, j
+REACHABLE p, k
+REACHABLE p, l
+REACHABLE p, q
+REACHABLE p, r
+REACHABLE p, rv
+REACHABLE p, rvg
+REACHABLE p, rvgr
+REACHABLE p, t
+REACHABLE p, main
+REACHABLE q, f
+REACHABLE q, g
+REACHABLE q, h
+REACHABLE q, i
+REACHABLE q, j
+REACHABLE q, k
+REACHABLE q, l
+REACHABLE q, p
+REACHABLE q, r
+REACHABLE q, rv
+REACHABLE q, rvg
+REACHABLE q, rvgr
+REACHABLE q, t
+REACHABLE q, main
+REACHABLE r, f
+REACHABLE r, g
+REACHABLE r, h
+REACHABLE r, i
+REACHABLE r, j
+REACHABLE r, k
+REACHABLE r, l
+REACHABLE r, p
+REACHABLE r, q
+REACHABLE r, rv
+REACHABLE r, rvg
+REACHABLE r, rvgr
+REACHABLE r, t
+REACHABLE r, main
+REACHABLE rv, f
+REACHABLE rv, g
+REACHABLE rv, h
+REACHABLE rv, i
+REACHABLE rv, j
+REACHABLE rv, k
+REACHABLE rv, l
+REACHABLE rv, p
+REACHABLE rv, q
+REACHABLE rv, r
+REACHABLE rv, rvg
+REACHABLE rv, rvgr
+REACHABLE rv, t
+REACHABLE rv, main
+REACHABLE rvg, f
+REACHABLE rvg, g
+REACHABLE rvg, h
+REACHABLE rvg, i
+REACHABLE rvg, j
+REACHABLE rvg, k
+REACHABLE rvg, l
+REACHABLE rvg, p
+REACHABLE rvg, q
+REACHABLE rvg, r
+REACHABLE rvg, rv
+REACHABLE rvg, rvgr
+REACHABLE rvg, t
+REACHABLE rvg, main
+REACHABLE rvgr, f
+REACHABLE rvgr, g
+REACHABLE rvgr, h
+REACHABLE rvgr, i
+REACHABLE rvgr, j
+REACHABLE rvgr, k
+REACHABLE rvgr, l
+REACHABLE rvgr, p
+REACHABLE rvgr, q
+REACHABLE rvgr, r
+REACHABLE rvgr, rv
+REACHABLE rvgr, rvg
+REACHABLE rvgr, t
+REACHABLE rvgr, main
+REACHABLE t, f
+REACHABLE t, g
+REACHABLE t, h
+REACHABLE t, i
+REACHABLE t, j
+REACHABLE t, k
+REACHABLE t, l
+REACHABLE t, p
+REACHABLE t, q
+REACHABLE t, r
+REACHABLE t, rv
+REACHABLE t, rvg
+REACHABLE t, rvgr
+REACHABLE t, main
+REACHABLE main, f
+REACHABLE main, g
+REACHABLE main, h
+REACHABLE main, i
+REACHABLE main, j
+REACHABLE main, k
+REACHABLE main, l
+REACHABLE main, p
+REACHABLE main, q
+REACHABLE main, r
+REACHABLE main, rv
+REACHABLE main, rvg
+REACHABLE main, rvgr
+REACHABLE main, t
+CO-RECURSIVE f, g
+CO-RECURSIVE f, h
+CO-RECURSIVE f, i
+CO-RECURSIVE f, j
+CO-RECURSIVE f, k
+CO-RECURSIVE f, l
+CO-RECURSIVE f, p
+CO-RECURSIVE f, q
+CO-RECURSIVE f, r
+CO-RECURSIVE f, rv
+CO-RECURSIVE f, rvg
+CO-RECURSIVE f, rvgr
+CO-RECURSIVE f, t
+CO-RECURSIVE f, main
+CO-RECURSIVE g, f
+CO-RECURSIVE g, h
+CO-RECURSIVE g, i
+CO-RECURSIVE g, j
+CO-RECURSIVE g, k
+CO-RECURSIVE g, l
+CO-RECURSIVE g, p
+CO-RECURSIVE g, q
+CO-RECURSIVE g, r
+CO-RECURSIVE g, rv
+CO-RECURSIVE g, rvg
+CO-RECURSIVE g, rvgr
+CO-RECURSIVE g, t
+CO-RECURSIVE g, main
+CO-RECURSIVE h, f
+CO-RECURSIVE h, g
+CO-RECURSIVE h, i
+CO-RECURSIVE h, j
+CO-RECURSIVE h, k
+CO-RECURSIVE h, l
+CO-RECURSIVE h, p
+CO-RECURSIVE h, q
+CO-RECURSIVE h, r
+CO-RECURSIVE h, rv
+CO-RECURSIVE h, rvg
+CO-RECURSIVE h, rvgr
+CO-RECURSIVE h, t
+CO-RECURSIVE h, main
+CO-RECURSIVE i, f
+CO-RECURSIVE i, g
+CO-RECURSIVE i, h
+CO-RECURSIVE i, j
+CO-RECURSIVE i, k
+CO-RECURSIVE i, l
+CO-RECURSIVE i, p
+CO-RECURSIVE i, q
+CO-RECURSIVE i, r
+CO-RECURSIVE i, rv
+CO-RECURSIVE i, rvg
+CO-RECURSIVE i, rvgr
+CO-RECURSIVE i, t
+CO-RECURSIVE i, main
+CO-RECURSIVE j, f
+CO-RECURSIVE j, g
+CO-RECURSIVE j, h
+CO-RECURSIVE j, i
+CO-RECURSIVE j, k
+CO-RECURSIVE j, l
+CO-RECURSIVE j, p
+CO-RECURSIVE j, q
+CO-RECURSIVE j, r
+CO-RECURSIVE j, rv
+CO-RECURSIVE j, rvg
+CO-RECURSIVE j, rvgr
+CO-RECURSIVE j, t
+CO-RECURSIVE j, main
+CO-RECURSIVE k, f
+CO-RECURSIVE k, g
+CO-RECURSIVE k, h
+CO-RECURSIVE k, i
+CO-RECURSIVE k, j
+CO-RECURSIVE k, l
+CO-RECURSIVE k, p
+CO-RECURSIVE k, q
+CO-RECURSIVE k, r
+CO-RECURSIVE k, rv
+CO-RECURSIVE k, rvg
+CO-RECURSIVE k, rvgr
+CO-RECURSIVE k, t
+CO-RECURSIVE k, main
+CO-RECURSIVE l, f
+CO-RECURSIVE l, g
+CO-RECURSIVE l, h
+CO-RECURSIVE l, i
+CO-RECURSIVE l, j
+CO-RECURSIVE l, k
+CO-RECURSIVE l, p
+CO-RECURSIVE l, q
+CO-RECURSIVE l, r
+CO-RECURSIVE l, rv
+CO-RECURSIVE l, rvg
+CO-RECURSIVE l, rvgr
+CO-RECURSIVE l, t
+CO-RECURSIVE l, main
+CO-RECURSIVE p, f
+CO-RECURSIVE p, g
+CO-RECURSIVE p, h
+CO-RECURSIVE p, i
+CO-RECURSIVE p, j
+CO-RECURSIVE p, k
+CO-RECURSIVE p, l
+CO-RECURSIVE p, q
+CO-RECURSIVE p, r
+CO-RECURSIVE p, rv
+CO-RECURSIVE p, rvg
+CO-RECURSIVE p, rvgr
+CO-RECURSIVE p, t
+CO-RECURSIVE p, main
+CO-RECURSIVE q, f
+CO-RECURSIVE q, g
+CO-RECURSIVE q, h
+CO-RECURSIVE q, i
+CO-RECURSIVE q, j
+CO-RECURSIVE q, k
+CO-RECURSIVE q, l
+CO-RECURSIVE q, p
+CO-RECURSIVE q, r
+CO-RECURSIVE q, rv
+CO-RECURSIVE q, rvg
+CO-RECURSIVE q, rvgr
+CO-RECURSIVE q, t
+CO-RECURSIVE q, main
+CO-RECURSIVE r, f
+CO-RECURSIVE r, g
+CO-RECURSIVE r, h
+CO-RECURSIVE r, i
+CO-RECURSIVE r, j
+CO-RECURSIVE r, k
+CO-RECURSIVE r, l
+CO-RECURSIVE r, p
+CO-RECURSIVE r, q
+CO-RECURSIVE r, rv
+CO-RECURSIVE r, rvg
+CO-RECURSIVE r, rvgr
+CO-RECURSIVE r, t
+CO-RECURSIVE r, main
+CO-RECURSIVE rv, f
+CO-RECURSIVE rv, g
+CO-RECURSIVE rv, h
+CO-RECURSIVE rv, i
+CO-RECURSIVE rv, j
+CO-RECURSIVE rv, k
+CO-RECURSIVE rv, l
+CO-RECURSIVE rv, p
+CO-RECURSIVE rv, q
+CO-RECURSIVE rv, r
+CO-RECURSIVE rv, rvg
+CO-RECURSIVE rv, rvgr
+CO-RECURSIVE rv, t
+CO-RECURSIVE rv, main
+CO-RECURSIVE rvg, f
+CO-RECURSIVE rvg, g
+CO-RECURSIVE rvg, h
+CO-RECURSIVE rvg, i
+CO-RECURSIVE rvg, j
+CO-RECURSIVE rvg, k
+CO-RECURSIVE rvg, l
+CO-RECURSIVE rvg, p
+CO-RECURSIVE rvg, q
+CO-RECURSIVE rvg, r
+CO-RECURSIVE rvg, rv
+CO-RECURSIVE rvg, rvgr
+CO-RECURSIVE rvg, t
+CO-RECURSIVE rvg, main
+CO-RECURSIVE rvgr, f
+CO-RECURSIVE rvgr, g
+CO-RECURSIVE rvgr, h
+CO-RECURSIVE rvgr, i
+CO-RECURSIVE rvgr, j
+CO-RECURSIVE rvgr, k
+CO-RECURSIVE rvgr, l
+CO-RECURSIVE rvgr, p
+CO-RECURSIVE rvgr, q
+CO-RECURSIVE rvgr, r
+CO-RECURSIVE rvgr, rv
+CO-RECURSIVE rvgr, rvg
+CO-RECURSIVE rvgr, t
+CO-RECURSIVE rvgr, main
+CO-RECURSIVE t, f
+CO-RECURSIVE t, g
+CO-RECURSIVE t, h
+CO-RECURSIVE t, i
+CO-RECURSIVE t, j
+CO-RECURSIVE t, k
+CO-RECURSIVE t, l
+CO-RECURSIVE t, p
+CO-RECURSIVE t, q
+CO-RECURSIVE t, r
+CO-RECURSIVE t, rv
+CO-RECURSIVE t, rvg
+CO-RECURSIVE t, rvgr
+CO-RECURSIVE t, main
+CO-RECURSIVE main, f
+CO-RECURSIVE main, g
+CO-RECURSIVE main, h
+CO-RECURSIVE main, i
+CO-RECURSIVE main, j
+CO-RECURSIVE main, k
+CO-RECURSIVE main, l
+CO-RECURSIVE main, p
+CO-RECURSIVE main, q
+CO-RECURSIVE main, r
+CO-RECURSIVE main, rv
+CO-RECURSIVE main, rvg
+CO-RECURSIVE main, rvgr
+CO-RECURSIVE main, t

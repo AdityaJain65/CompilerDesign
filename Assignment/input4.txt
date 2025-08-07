@@ -1,0 +1,8 @@
+p = q + r
+s = p + 1
+if s < t goto L1
+u = s + t
+v = q + r
+L1:
+w = u + t
+print w

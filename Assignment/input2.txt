@@ -1,0 +1,10 @@
+i = 0
+sum = 0
+x = 0
+L1:
+if i >= x goto L2
+sum = sum + i
+i = i + 1
+goto L1
+L2:
+print sum

@@ -1,0 +1,27 @@
+1: x = 5
+2: y = 10
+3: z = x + y
+4: L1: 
+5: if z < y goto L2
+6: z = z - 5
+7: goto L1
+8: L2: 
+9: a = z * 2
+10: b = x + 3
+11: if b > y goto L3
+12: b = b + 10
+13: L3: 
+14: print b
+15: print z
+
+
+2
+7
+10
+14
+
+
+x y
+x y z
+b y z
+z

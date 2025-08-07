@@ -1,0 +1,6 @@
+main:
+t1 = a
+t2 = b
+param1 = t1
+param2 = t2
+call func

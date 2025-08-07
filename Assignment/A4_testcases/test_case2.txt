@@ -1,0 +1,30 @@
+1: count = 0
+2: sum = 0
+3: L1: 
+4: if count < sum goto L2
+5: sum = sum + count
+6: count = count + 1
+7: goto L1
+8: L2: 
+9: avg = sum / count
+10: print sum
+11: print avg
+12: L3: 
+13: if count >= avg goto L4
+14: goto L5
+15: L4: 
+16: print avg
+17: L5: 
+18: print count
+
+
+4
+9
+15
+18
+
+
+count sum
+avg count sum
+avg count
+#empty-printSpace

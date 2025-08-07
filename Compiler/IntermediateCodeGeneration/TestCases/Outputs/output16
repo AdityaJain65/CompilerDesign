@@ -1,0 +1,27 @@
+add:
+x = param1
+y = param2
+z = param3
+t1 = x + y
+t2 = t1 + z
+retval = t2
+return
+main:
+t3 = 1
+abacus = t3
+t4 = 2
+babbage = t4
+t5 = 3
+claude = t5
+t6 = abacus
+t7 = babbage
+t8 = claude
+param1 = t6
+param2 = t7
+param3 = t8
+call add
+t9 = retval
+debian = t9
+t10 = debian
+retval = t10
+return

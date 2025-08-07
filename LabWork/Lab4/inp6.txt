@@ -1,0 +1,12 @@
+qwertyuiopasdfghjklzxcvbnmasdfg=10
+qwertyuiopasdfghjklzxcvbnm12345=9
+print qwertyuiopasdfghjklzxcvbnm12345
+print qwertyuiopasdfghjklzxcvbnmasdfg
+qwertyuiop_asdfghjkl_zxcvbnm_56 = 7
+print qwertyuiop_asdfghjkl_zxcvbnm_56
+_qwertyuiopasdfghjk_zxcvbn_m = 6383
+print _qwertyuiopasdfghjk_zxcvbn_m 
+_a = 91290
+print _a
+qwertyuiopasdfghjklzxcvbnmqwerty = 100
+print qwertyuiopasdfghjklzxcvbnmqwerty

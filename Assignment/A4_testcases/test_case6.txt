@@ -1,0 +1,26 @@
+1: m = 1
+2: n = 2
+3: p = 3
+4: L1: 
+5: if m < n goto L2
+6: p = p + 1
+7: m = m + 2
+8: goto L1
+9: L2: 
+10: q = n + p
+11: if q > n goto L3
+12: q = q + 3
+13: L3: 
+14: print q
+15: print m
+16: print n
+
+
+6
+12
+15
+
+
+m n p
+m n q
+n

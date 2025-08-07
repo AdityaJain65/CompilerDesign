@@ -1,0 +1,29 @@
+global global_var
+add:
+x = param1
+y = param2
+t1 = x + y
+retval = t1
+return
+main:
+t2 = 7
+global_var = t2
+t3 = 5
+a = t3
+t4 = 10
+b = t4
+t5 = a
+t6 = b
+param1 = t5
+param2 = t6
+call add
+t7 = retval
+result = t7
+t8 = "Result: %d\n"
+t9 = result
+param1 = t8
+param2 = t9
+call printf
+t10 = result
+retval = t10
+return

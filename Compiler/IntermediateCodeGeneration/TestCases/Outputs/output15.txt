@@ -1,0 +1,6 @@
+main:
+t1 = "Result: %d"
+t2 = x
+param1 = t1
+param2 = t2
+call printf

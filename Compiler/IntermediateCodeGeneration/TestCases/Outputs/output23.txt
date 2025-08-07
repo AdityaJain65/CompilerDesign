@@ -1,0 +1,46 @@
+main:
+t1 = 0
+i = t1
+L1:
+t2 = i
+t3 = n
+t4 = t2 < t3
+if (t4) goto L2
+goto L3
+L2:
+t5 = x + 1
+x = t5
+t6 = 0
+j = t6
+L4:
+t7 = j
+t8 = m
+t9 = t7 < t8
+if (t9) goto L5
+goto L6
+L5:
+t10 = a
+if (t10) goto L7
+t11 = b
+if (t11) goto L8
+goto L9
+L8:
+t12 = c
+if (t12) goto L7
+goto L9
+L7:
+t13 = y + 1
+y = t13
+goto L10
+L9:
+t14 = z + 1
+z = t14
+L10:
+t15= j + 1
+j = t15
+goto L4
+L6:
+t16= i + 1
+i = t16
+goto L1
+L3:

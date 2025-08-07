@@ -1,0 +1,8 @@
+void main(){
+int x;
+float y;
+x = 1.200000;
+printf("%d\n", x);
+y = x / 2;
+printf("%f\n", y);
+}

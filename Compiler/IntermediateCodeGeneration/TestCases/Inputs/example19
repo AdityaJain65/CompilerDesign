@@ -1,0 +1,10 @@
+int main()
+{
+    int a;
+    int b;
+    char str[10];
+    a = 2;
+    b = 3;
+    str[a + b * a] = 'A';
+    return 0;
+}

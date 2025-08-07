@@ -1,0 +1,48 @@
+main:
+t1 = 100
+data = t1
+t2 = 0
+i = t2
+L1:
+t3 = i
+t4 = 10
+t5 = t3 < t4
+if (t5) goto L2
+goto L3
+L2:
+t6 = data + 1
+data = t6
+t7 = "Bye Bye %d"
+t8 = i
+param1 = t7
+param2 = t8
+call printf
+t9= i + 1
+i = t9
+goto L1
+L3:
+t10 = data
+t11 = 111
+t12 = t10 > t11
+if (t12) goto L4
+goto L5
+L4:
+t13 = i
+t14 = 10
+t15 = t13 < t14
+if (t15) goto L6
+goto L7
+L6:
+t16 = "Failed"
+param1 = t16
+call printf
+goto L8
+L7:
+t17 = "Success"
+param1 = t17
+call printf
+L8:
+L5:
+t18 = 0
+retval = t18
+return

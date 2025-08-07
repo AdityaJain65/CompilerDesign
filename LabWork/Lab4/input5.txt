@@ -1,0 +1,13 @@
+a=3
+b=5
+print a
+z=heuy3iu43higdwhtf432h9p2y0piufiu8ot43yt43g98y9o854394g38yg130pt
+{
+    a=5
+    c=3-5
+    print a
+    print b
+    print c
+}
+print a
+print c

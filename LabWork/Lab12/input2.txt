@@ -1,0 +1,21 @@
+void h() {return; }
+void g0() {h(); return;}
+void g1() {h(); return;}
+void g() {g0(); g1(); return;}
+void f() {f(); return;}
+
+
+int main() {
+    if(1>0) { f(); }
+    if(1<0) { h(); }
+    else { g(); }
+
+    return 0;
+}
+%%
+REACHABLE g,h
+SELF-RECURSIVE  f
+DEAD f
+CO-RECURSIVE f,g
+DEPTH main
+DEPTH g

@@ -1,0 +1,4 @@
+<html>
+<img src="digit.png" id="img1">
+</img>
+</html>

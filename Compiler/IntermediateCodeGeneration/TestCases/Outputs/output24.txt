@@ -1,0 +1,26 @@
+main:
+t1 = a 
+t2 = b 
+t3 = t1 < t2 
+if (t3) goto L4 
+goto L1 
+L1:
+t4 = b 
+t5 = c 
+t6 = t4 > t5 
+if (t6) goto L4 
+goto L2 
+L2:
+goto L3 
+L4:
+t7 = y 
+t8 = a 
+t9 = t7 > t8 
+if (t9) goto L5 
+goto L3 
+L3:
+goto L6 
+L5:
+t10 = y + 1
+y = t10
+L6:

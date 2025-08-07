@@ -1,0 +1,7 @@
+sum:
+t1 = a + 5
+total = t1
+t2 = total
+retval = t2
+return
+main:

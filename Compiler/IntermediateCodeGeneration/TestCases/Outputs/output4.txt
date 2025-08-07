@@ -1,0 +1,14 @@
+t1 = a
+t2 = b
+t3 = t1 > t2
+t4 = not t3
+if (t4) goto L1
+goto L2
+L1:
+t5 = 1
+result = t5
+goto L3
+L2:
+t6 = 0
+result = t6
+L3:

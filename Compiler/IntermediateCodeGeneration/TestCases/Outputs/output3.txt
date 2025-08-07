@@ -1,0 +1,17 @@
+t1 = a
+t2 = b
+t3 = t1 < t2
+if (t3) goto L1
+t4 = b
+t5 = c
+t6 = t4 < t5
+if (t6) goto L1
+goto L2
+L1:
+t7 = 1
+result = t7
+goto L3
+L2:
+t8 = 0
+result = t8
+L3:

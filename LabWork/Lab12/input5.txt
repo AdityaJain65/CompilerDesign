@@ -1,0 +1,103 @@
+void h() {g();return; }
+void g0() {h(); return;}
+void g() {g0(); return;}
+void f() {g();g0(); return;}
+void k() {int z_;
+z_=0;
+z_=z_+(2-1);
+z_=z_+1;
+if(z_==1&&z_==2)
+{
+k();
+}
+else
+{
+    p();
+    t();
+}return;}
+void p(){ k(); return;}
+void t() {p();return;}
+void w(){return;}
+void y(){return;}
+void z(){return;}
+
+int main() {
+    int x;
+    x=8;
+    if(1<x){x=x+2;g();}
+    else{x=x+1;}
+    if(x==10)
+    {
+        k();
+        x=x+2;
+        if(x>12)
+        {
+            f();
+            x=x+2;
+        }
+        else
+        { 
+            if(x==12)
+            {
+                h();
+                x=x+8;
+            }
+        }
+    }
+    if(x==20)
+    {
+        g0();
+        x=x-10;
+    }
+    else
+    {
+        p();
+        x=x-20;
+    }
+    if(x==10)
+    {
+        x=x+2;
+        if(x==12)
+        {
+            x=x+2;
+            t();
+            x=x+2;
+            if(x==16)
+            {
+                y();
+                x=x+4;
+                z();
+            }
+            else
+            {
+                w();
+                x=x+2;
+            }
+        }
+        else
+        {
+            p();
+        }
+        x=(((x-2)-4)-2);
+    }
+    return 0;
+}
+%%
+REACHABLE g,h
+EVENTUALLY-RECURSIVE  g0
+DEAD f
+DEPTH g0
+DEAD k
+DEPTH k
+DEAD p
+DEPTH k
+DEPTH p
+DEPTH t
+DEAD t
+DEAD main
+SELF-RECURSIVE k
+SELF-RECURSIVE p
+SELF-RECURSIVE t
+EVENTUALLY-RECURSIVE k
+EVENTUALLY-RECURSIVE p
+EVENTUALLY-RECURSIVE t

@@ -1,0 +1,32 @@
+void a(){
+       b();
+    f();
+ 
+    
+    return; 
+}
+
+void f(){
+    c();
+    return;
+}
+
+void d(){
+    e();
+    return;
+}
+
+void b(){
+    d();
+    return;
+}
+
+int main(){
+    a();
+    return 0;
+}
+
+%%
+
+DEPTH main
+DEAD main

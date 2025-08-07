@@ -1,0 +1,20 @@
+1: p = 1
+2: q = p + 3
+3: r = 5
+4: if q != r goto L1
+5: p = p * r
+6: goto L2
+7: L1: 
+8: p = p + q
+9: L2: 
+10: print p
+
+
+3
+6
+9
+
+
+p q r
+p
+p
